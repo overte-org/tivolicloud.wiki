@@ -6,6 +6,8 @@ This repository is a clone of the Tivoli Cloud VR project, which shut down and r
 
 Anyone! You should be familiar with the old High Fidelity VR program, or its forks: Vircadia, Overte and Tivoli and have a good understanding of C++ and/or JavaScript.
 
+To tag issues you'll have to be a memeber of the [Tivoli Merge](https://github.com/orgs/overte-org/teams/tivoli-merge) team. Just ask to join.
+
 ## What to merge
 
 We want to merge anything that could be useful to our project -- bug fixes, cool features, cleanup, etc.
