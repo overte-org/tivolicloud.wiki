@@ -16,6 +16,7 @@ We want to merge anything that could be useful to our project -- bug fixes, cool
 
 * Code not written by either Caitlyn or Maki. They wrote most of the code. It's not certain yet whether any other contributors agreed to the change of license. So for the time being, we're ignoring the code written by anyone else, unless we have their agreement.
 * Branding. We have our own brand.
+* Support for things we don't use. For instance commits regarding GitLab.
 * Large, complex and fragile features. If something took 50 commits to take shape, we probably don't want it yet. Large changes can be hard to integrate, and hard to debug since we're not the people that wrote them.
 * Code that is not well understood. If nobody knows exactly what a commit is doing, and why the approach taken is a good idea, it shouldn't go in until we figure it out. 
 * Bugs and low quality code. Any code taken from here needs to be reviewed.
